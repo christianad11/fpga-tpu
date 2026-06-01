@@ -1,0 +1,46 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Downloaded datasets and local sample captures
+python/data/
+
+# Quartus generated output
+db/
+incremental_db/
+output_files/
+simulation/
+greybox_tmp/
+*.bak
+*.cmp
+*.done
+*.eqn
+*.fit.*
+*.jdi
+*.map.*
+*.pin
+*.pof
+*.qar
+*.qws
+*.rpt
+*.smsg
+*.sof
+*.sta.*
+*.summary
+*.tan.*
+
+# ModelSim / Questa generated output
+work/
+transcript
+vsim.wlf
+*.vcd
+*.wlf
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
